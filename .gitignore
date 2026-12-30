@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Compilados
+dist/
+build/
+
+# Variables de entorno (nunca subir claves ni contraseñas)
+.env
+.env.*
+!.env.example
+
+# Registros y cobertura
+*.log
+npm-debug.log*
+coverage/
+
+# Archivos subidos en pruebas
+uploads/
+
+# Editores y sistema
+.idea/
+.DS_Store
+Thumbs.db
+
+# Contexto de trabajo (no se sube)
+CONTEXTO.md
